@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Core/Amethyst.Core.csproj" />
+  <Project Path="Windows/Amethyst.Windows.csproj" />
+</Solution>
